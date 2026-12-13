@@ -1,0 +1,11 @@
+{
+  "name": "royal-ai-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Royal AI tanıtım ve indirme sitesi (statik, Vercel uyumlu)",
+  "scripts": {
+    "dev": "npx --yes serve . -l 4173",
+    "deploy": "npx --yes vercel deploy --prod",
+    "download": "node copy-download.mjs"
+  }
+}

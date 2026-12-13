@@ -1,0 +1,1 @@
+"""Arayuz is parcaciklari."""

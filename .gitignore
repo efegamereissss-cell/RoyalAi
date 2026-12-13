@@ -1,0 +1,36 @@
+# ---- derleme ciktilari (buyuk dosyalar) ----
+dist/
+build/
+models/*.gguf
+models/*.part
+
+# ---- site indirme dosyasi: GitHub Releases'te tutulur ----
+site/downloads/*.exe
+site/downloads/*.zip
+
+# ---- gelistirme ortami ----
+.venv/
+.venv312/
+__pycache__/
+*.pyc
+*.log
+logs/
+chats/
+royal_ai_settings.json
+.vercel/
+node_modules/
+
+# ---- bot gecici dosyalari ----
+.abacusai-bot/
+
+# ---- kisisel ----
+tools/*.png
+
+# ---- llama.cpp ikilileri: kurulum paketinde dagitilir, depoda tutulmaz ----
+bin/*.zip
+bin/llama/*.dll
+bin/llama/*.exe
+bin/llama/*
+!bin/llama/.gitkeep
+BenimAI.spec
+RoyalAIWeb.spec

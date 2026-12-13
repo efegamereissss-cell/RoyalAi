@@ -1,0 +1,23 @@
+Royal AI — Son Kullanıcı Lisans Sözleşmesi (EULA)
+==================================================
+
+1. Lisans
+   Bu yazılım (Royal AI) "olduğu gibi" sunulur. Onlyany_ tarafından geliştirilmiştir.
+
+2. Kullanım
+   Royal AI, tamamen bilgisayarınızda çalışır. Sohbetleriniz, ayarlarınız ve
+   model dosyalarınız hiçbir sunucuya gönderilmez.
+
+3. Üçüncü taraf bileşenler
+   - llama.cpp (MIT Lisansı) — yerel yapay zekâ motoru
+   - Qwen3 model ağırlıkları (Apache-2.0, Alibaba Qwen ekibi)
+   - PySide6 / Qt (LGPL-3.0)
+   - Pygments (BSD-2-Clause)
+   Bu bileşenlerin lisansları geçerlidir.
+
+4. Sorumluluk
+   Yapay zekâ çıktıları hatalı olabilir. Önemli bilgileri doğrulayın.
+   Yazılımın kullanımından doğacak sonuçlardan kullanıcı sorumludur.
+
+5. Garanti yoktur
+   Yazılımın hatasız çalışacağı veya belirli bir amaca uygunluğu garanti edilmez.

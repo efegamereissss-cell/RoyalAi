@@ -1,0 +1,13 @@
+PySide6==6.12.1
+huggingface_hub>=0.30
+hf_xet
+pygments>=2.17
+nvidia-ml-py>=12.535
+
+# NOT: Yerel yapay zeka motoru olarak llama.cpp'nin resmi hazir ikilisi
+# (bin/llama/llama-server.exe) uygulamayla birlikte gelir. llama-cpp-python
+# kurulumu gerekmez; bu yuzden NVIDIA surucusu disinda hicbir sistem
+# bileseni (CUDA Toolkit, Visual Studio, Visual C++ Redistributable) gerekmez.
+#
+# Yalnizca gelistirme/derleme icin:
+#   pyinstaller==6.22.3

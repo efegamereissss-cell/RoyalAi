@@ -1,0 +1,5 @@
+# büyük kurulum dosyaları: GitHub Releases'te tutulur (site/downloads'a copy-download.mjs ile gelir)
+downloads/*.exe
+downloads/*.zip
+node_modules/
+.vercel/

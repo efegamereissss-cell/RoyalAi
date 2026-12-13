@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Royal AI — Bilgisayarında çalışan yapay zekâ</title>
+<meta name="description" content="Royal AI: tamamen çevrimdışı, bilgisayarında çalışan yapay zekâ asistanı. Sohbetlerin cihazından çıkmaz. Windows için ücretsiz indir." />
+<meta name="theme-color" content="#0b0b12" />
+<meta property="og:title" content="Royal AI — Bilgisayarında çalışan yapay zekâ" />
+<meta property="og:description" content="Tamamen çevrimdışı çalışan, sohbetlerin cihazından çıkmayan yapay zekâ asistanı." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="/assets/og.png" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <a class="brand" href="#top">
+    <span class="brand-mark">R</span>
+    <span class="brand-text">Royal <b>AI</b></span>
+  </a>
+  <nav class="nav-links">
+    <a href="#ozellikler">Özellikler</a>
+    <a href="#nasil">Nasıl çalışır</a>
+    <a href="#sss">SSS</a>
+    <a href="/chat" class="nav-chat">Sohbet</a>
+  </nav>
+  <a class="btn btn-ghost nav-cta" href="#indir" data-download>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+    İndir
+  </a>
+</header>
+
+<!-- ================= HERO ================= -->
+<main id="top">
+<section class="hero">
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="hero-glow" aria-hidden="true"></div>
+
+  <div class="hero-inner">
+    <div class="pill reveal">
+      <span class="dot"></span>
+      %100 çevrimdışı · veriler cihazında kalır
+    </div>
+
+    <h1 class="reveal">
+      Yapay zekâ,<br />
+      <span class="grad">senin bilgisayarında.</span>
+    </h1>
+
+    <p class="lead reveal">
+      Royal AI; Qwen3 modelini kendi donanımında çalıştırır. İnternet olmadan sohbet et,
+      kod yaz, metin özetle. Mesajların hiçbir sunucuya gitmez.
+    </p>
+
+    <div class="hero-actions reveal">
+      <a class="btn btn-primary btn-lg" href="/downloads/ROYAL-AI-SETUP.exe" data-download>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+        Windows için indir
+      </a>
+      <a class="btn btn-outline btn-lg" href="/chat">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 11-6.2-8.6"/><path d="M21 3v6h-6"/></svg>
+        Tarayıcıda sohbet et
+      </a>
+    </div>
+
+    <p class="hero-meta reveal">
+      <span id="dl-version">v1.0.0</span> · <span id="dl-size">684 MB</span> · Windows 10/11 (64-bit) · Ücretsiz
+    </p>
+
+    <p class="hero-web reveal">
+      Yeni: <a href="/chat">tarayıcıdan sohbet</a> — model yine senin bilgisayarında çalışır.
+    </p>
+
+    <!-- 3B / three.js sahnesi -->
+    <div class="hero-stage reveal" id="hero-stage">
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <div class="stage-hint">Sürükle &amp; döndür</div>
+    </div>
+  </div>
+
+  <div class="scroll-hint" aria-hidden="true"><span></span></div>
+</section>
+
+<!-- ================= LOGOS / STATS ================= -->
+<section class="stats">
+  <div class="stat reveal"><b id="stat-speed">40</b><span>token/sn (RTX 3060)</span></div>
+  <div class="stat reveal"><b>0</b><span>sunucuya gönderilen mesaj</span></div>
+  <div class="stat reveal"><b>2.5 GB</b><span>model boyutu</span></div>
+  <div class="stat reveal"><b>∞</b><span>sohbet, sınır yok</span></div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section class="section" id="ozellikler">
+  <div class="section-head reveal">
+    <span class="eyebrow">Neden Royal AI</span>
+    <h2>Buluta bağlı olmayan bir asistan</h2>
+    <p>Kur, çalıştır, kullan. Hesap açmak yok, abonelik yok, veri politikası okumak yok.</p>
+  </div>
+
+  <div class="cards">
+    <article class="card reveal tilt">
+      <div class="card-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2l7 4v6c0 5-3 8-7 10-4-2-7-5-7-10V6l7-4z"/><path d="M9 12l2 2 4-4"/></svg>
+      </div>
+      <h3>Gizlilik gerçek</h3>
+      <p>Model cihazında çalışır; sohbetler ağa çıkmaz. Uçak modunda bile çalışır.</p>
+    </article>
+
+    <article class="card reveal tilt">
+      <div class="card-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg>
+      </div>
+      <h3>GPU hızlandırma</h3>
+      <p>NVIDIA ekran kartı varsa model tamamen GPU'ya yüklenir; yoksa CPU'da çalışır.</p>
+    </article>
+
+    <article class="card reveal tilt">
+      <div class="card-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 6l-2 12"/></svg>
+      </div>
+      <h3>Kod blokları</h3>
+      <p>Sözdizimi vurgulama, tek tuşla kopyalama ve satır sonu bozulmayan kod alanları.</p>
+    </article>
+
+    <article class="card reveal tilt">
+      <div class="card-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16M4 12h16M4 19h10"/></svg>
+      </div>
+      <h3>Akışlı yanıt</h3>
+      <p>Yanıtlar yazıldıkça ekranda görünür; istediğin an durdurabilir, yeniden deneyebilirsin.</p>
+    </article>
+
+    <article class="card reveal tilt">
+      <div class="card-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 12a9 9 0 11-6.2-8.6"/><path d="M21 3v6h-6"/></svg>
+      </div>
+      <h3>Kalıcı geçmiş</h3>
+      <p>Sohbetler yerel olarak saklanır. Uygulamayı kapatıp açtığında kaldığın yerden devam.</p>
+    </article>
+
+    <article class="card reveal tilt">
+      <div class="card-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg>
+      </div>
+      <h3>Ayarlanabilir</h3>
+      <p>Model seçimi (4B / 8B), bağlam uzunluğu, yaratıcılık ve sistem komutu sende.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="section section-dark" id="nasil">
+  <div class="section-head reveal">
+    <span class="eyebrow">3 adım</span>
+    <h2>Kurulum iki dakika</h2>
+    <p>İndir, çalıştır, model inerken kahveni al.</p>
+  </div>
+
+  <div class="steps">
+    <div class="step reveal">
+      <span class="step-num">01</span>
+      <h3>İndir ve kur</h3>
+      <p><code>ROYAL AI SETUP.exe</code> dosyasını çalıştır. Türkçe sihirbaz kurulumu tamamlar.</p>
+    </div>
+    <div class="step reveal">
+      <span class="step-num">02</span>
+      <h3>Modeli seç</h3>
+      <p>İlk açılışta 4B (hafif) veya 8B (güçlü) modeli ilerleme çubuğuyla otomatik indirilir.</p>
+    </div>
+    <div class="step reveal">
+      <span class="step-num">03</span>
+      <h3>Sohbet et</h3>
+      <p>Model GPU'na yüklenir ve çalışmaya başlar. İnternet kapalı olsa da sorunsuz.</p>
+    </div>
+  </div>
+
+  <div class="term reveal" aria-hidden="true">
+    <div class="term-bar"><i></i><i></i><i></i><span>royal-ai — terminal</span></div>
+    <pre><code><span class="c">$</span> royal-ai --status
+<span class="ok">✓</span> Model      Qwen3-4B-Instruct (Q4_K_M)
+<span class="ok">✓</span> Cihaz      NVIDIA GeForce RTX 3060 · 12 GB
+<span class="ok">✓</span> Motor      llama.cpp · CUDA 12.4
+<span class="ok">✓</span> Ağ         bağlantı gerekmez
+<span class="c">$</span> royal-ai "kediler hakkında iki cümle yaz"
+<span class="dim">→ akış başladı · 41.2 token/sn</span></code></pre>
+  </div>
+</section>
+
+<!-- ================= DOWNLOAD ================= -->
+<section class="download" id="indir">
+  <div class="download-inner reveal">
+    <div class="dl-text">
+      <span class="eyebrow">Ücretsiz</span>
+      <h2>Royal AI'yi indir</h2>
+      <p>Windows 10/11 (64-bit). Kurulum paketi model ağırlıkları hariç ~684 MB; model ilk açılışta indirilir.</p>
+      <ul class="dl-list">
+        <li>Kurulum sihirbazı Türkçe</li>
+        <li>Masaüstü ve başlat menüsü kısayolu</li>
+        <li>Denetim Masası'ndan temiz kaldırma</li>
+      </ul>
+    </div>
+    <div class="dl-card">
+      <div class="dl-os">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5l7.5-1v7H3v-6zM11.5 4.3L21 3v8.5h-9.5v-7.2zM3 12.5h7.5v7L3 18.5v-6zM11.5 12.5H21V21l-9.5-1.3v-7.2z"/></svg>
+        <div>
+          <strong>Windows</strong>
+          <span>Setup · x64</span>
+        </div>
+      </div>
+      <a class="btn btn-primary btn-block" href="/downloads/ROYAL-AI-SETUP.exe" data-download>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+        ROYAL AI SETUP.exe
+      </a>
+      <p class="dl-small" id="dl-hash">SHA-256: 234ea667d836d873…</p>
+      <a class="btn btn-outline btn-block" href="/chat">Kurulum olmadan tarayıcıda dene</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section" id="sss">
+  <div class="section-head reveal">
+    <span class="eyebrow">SSS</span>
+    <h2>Sık sorulan sorular</h2>
+  </div>
+  <div class="faq">
+    <details class="reveal"><summary>İnternet gerekiyor mu?</summary><p>Sohbet için hayır. Sadece ilk model indirmesi internet ister; sonrasında uçak modunda çalışır.</p></details>
+    <details class="reveal"><summary>Donanımım yeterli mi?</summary><p>4B model için 8 GB RAM yeterli. 8B model için 16 GB RAM veya 8 GB VRAM önerilir. NVIDIA GPU varsa otomatik hızlanır.</p></details>
+    <details class="reveal"><summary>Sohbetlerim nereye kaydediliyor?</summary><p><code>%APPDATA%\Royal AI</code> klasörüne, sadece senin bilgisayarına. Hiçbir sunucuya gönderilmez.</p></details>
+    <details class="reveal"><summary>Ücretli mi?</summary><p>Hayır. Uygulama ücretsizdir; model açık kaynaklıdır (Qwen3, Apache-2.0).</p></details>
+    <details class="reveal"><summary>Seni kim yaptı?</summary><p>Royal AI, <b>Onlyany_</b> tarafından geliştirildi.</p></details>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="brand">
+      <span class="brand-mark">R</span>
+      <span class="brand-text">Royal <b>AI</b></span>
+    </div>
+    <p class="footer-note">Onlyany_ tarafından geliştirildi · © <span id="year">2026</span> Royal AI</p>
+    <div class="footer-links">
+      <a href="https://github.com/efegamereissss-cell/RoyalAi" target="_blank" rel="noopener">GitHub</a>
+      <a href="#indir">İndir</a>
+      <a href="#sss">SSS</a>
+    </div>
+  </div>
+</footer>
+
+<!-- three.js (CDN) -->
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="/main.js"></script>
+</body>
+</html>
