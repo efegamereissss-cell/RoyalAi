@@ -53,8 +53,37 @@ fetch("/version.json", { cache: "no-store" })
     const size = document.getElementById("dl-size");
     if (ver && v.version) ver.textContent = "v" + v.version;
     if (size && v.size) size.textContent = v.size;
+    // indirme bağlantıları: version.json'daki güncel dosya adresi
+    if (v.file) {
+      document.querySelectorAll("[data-download]").forEach((a) => {
+        a.setAttribute("href", v.file);
+        a.setAttribute("rel", "noopener");
+      });
+    }
   })
   .catch(() => {});
+
+/* İndirme tıklaması: dosya yoksa kullanıcıyı sessiz bırakma */
+document.querySelectorAll("[data-download]").forEach((a) => {
+  a.addEventListener("click", async (e) => {
+    const url = a.getAttribute("href");
+    if (!url || url.startsWith("/downloads/")) return; // yerel kopya varsa normal indir
+    e.preventDefault();
+    a.classList.add("loading");
+    try {
+      const res = await fetch(url, { method: "HEAD", redirect: "follow" });
+      if (res.ok) {
+        window.location.href = url;
+      } else {
+        window.open(url, "_blank", "noopener");
+      }
+    } catch {
+      window.location.href = url;
+    } finally {
+      a.classList.remove("loading");
+    }
+  });
+});
 
 /* ================================================================ */
 /*  2) Arka plan: parçacık alanı (hero)                              */
