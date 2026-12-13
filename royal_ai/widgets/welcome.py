@@ -44,8 +44,7 @@ class WelcomePane(QWidget):
         col.addWidget(title)
 
         sub = QLabel(
-            "Tamamen bu bilgisayarda çalışır, internet gerekmez. "
-            "Onlyany_ tarafından yaratıldı."
+            "Tamamen bu bilgisayarda çalışır, internet gerekmez."
         )
         sub.setAlignment(Qt.AlignHCenter)
         sub.setWordWrap(True)

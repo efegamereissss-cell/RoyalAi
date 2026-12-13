@@ -147,10 +147,11 @@ class SettingsDialog(QDialog):
         self.threads_spin.setValue(settings.n_threads)
         form.addRow("CPU iş parçacığı", self.threads_spin)
 
+        # Sistem komutu arayüzde gösterilmez; gelişmiş kullanıcı için gizli tutulur.
         self.system_edit = QTextEdit()
         self.system_edit.setPlainText(settings.system_prompt)
         self.system_edit.setFixedHeight(80)
-        form.addRow("Sistem komutu", self.system_edit)
+        self.system_edit.setVisible(False)
 
         root.addLayout(form)
 
@@ -197,7 +198,8 @@ class SettingsDialog(QDialog):
         s.temperature = round(self.temp_slider.value() / 100, 2)
         s.max_tokens = self.max_tokens_spin.value()
         s.n_threads = self.threads_spin.value()
-        s.system_prompt = self.system_edit.toPlainText().strip() or s.system_prompt
+        typed = self.system_edit.toPlainText().strip()
+        s.system_prompt = typed or Settings().system_prompt
         return s
 
 

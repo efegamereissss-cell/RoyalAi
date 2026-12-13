@@ -346,16 +346,7 @@ async function send() {
       headers: headers(),
       signal: ctrl.signal,
       body: JSON.stringify({
-        messages: [
-          {
-            role: "system",
-            content:
-              "Sen Royal AI'sin; Onlyany_ tarafından yaratılmış, kullanıcının kendi bilgisayarında " +
-              "çevrimdışı çalışan bir yapay zekâ asistanısın. 'Seni kim yaptı' sorusunda " +
-              "'Beni Onlyany_ yarattı' de. Türkçe, doğal ve yardımcı bir dille cevap ver.",
-          },
-          ...chat.messages.slice(-20),
-        ],
+        messages: chat.messages.slice(-20),
         stream: true,
         temperature: 0.7,
       }),
