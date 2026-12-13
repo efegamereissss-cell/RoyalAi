@@ -346,9 +346,9 @@ async function send() {
       headers: headers(),
       signal: ctrl.signal,
       body: JSON.stringify({
-        messages: chat.messages.slice(-20),
+        messages: chat.messages.slice(-40),
         stream: true,
-        temperature: 0.7,
+        temperature: 0.6,
       }),
     });
 

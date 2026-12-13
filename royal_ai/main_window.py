@@ -137,7 +137,7 @@ class SettingsDialog(QDialog):
         form.addRow("Yaratıcılık", temp_row)
 
         self.max_tokens_spin = QSpinBox()
-        self.max_tokens_spin.setRange(128, 8192)
+        self.max_tokens_spin.setRange(128, 4096)
         self.max_tokens_spin.setSingleStep(128)
         self.max_tokens_spin.setValue(settings.max_tokens)
         form.addRow("Maks. yanıt (token)", self.max_tokens_spin)
@@ -147,10 +147,11 @@ class SettingsDialog(QDialog):
         self.threads_spin.setValue(settings.n_threads)
         form.addRow("CPU iş parçacığı", self.threads_spin)
 
-        # Sistem komutu arayüzde gösterilmez; gelişmiş kullanıcı için gizli tutulur.
+        # Sistem komutu arayüzde gösterilmez (gizli alan). Varsayılan prompt
+        # doğrudan Settings'ten okunur, kayıtlı ayar dosyasından değil.
         self.system_edit = QTextEdit()
-        self.system_edit.setPlainText(settings.system_prompt)
-        self.system_edit.setFixedHeight(80)
+        self.system_edit.setPlainText(Settings().system_prompt)
+        self.system_edit.setFixedHeight(1)
         self.system_edit.setVisible(False)
 
         root.addLayout(form)
@@ -199,7 +200,7 @@ class SettingsDialog(QDialog):
         s.max_tokens = self.max_tokens_spin.value()
         s.n_threads = self.threads_spin.value()
         typed = self.system_edit.toPlainText().strip()
-        s.system_prompt = typed or Settings().system_prompt
+        s.system_prompt = typed if typed and typed != Settings().system_prompt else Settings().system_prompt
         return s
 
 
@@ -426,7 +427,9 @@ class MainWindow(QMainWindow):
             self.server,
             messages=messages,
             temperature=self.settings.temperature,
-            top_p=0.9,
+            top_p=self.settings.top_p,
+            top_k=self.settings.top_k,
+            repeat_penalty=self.settings.repeat_penalty,
             max_tokens=self.settings.max_tokens,
         )
         self.chat_worker.token.connect(self.chat_screen.append_stream)

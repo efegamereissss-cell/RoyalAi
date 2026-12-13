@@ -61,6 +61,8 @@ class ChatWorker(QThread):
         temperature: float,
         top_p: float,
         max_tokens: int,
+        top_k: int = 20,
+        repeat_penalty: float = 1.05,
         parent=None,
     ) -> None:
         super().__init__(parent)
@@ -69,6 +71,8 @@ class ChatWorker(QThread):
         self.temperature = temperature
         self.top_p = top_p
         self.max_tokens = max_tokens
+        self.top_k = top_k
+        self.repeat_penalty = repeat_penalty
         self._stop = False
 
     def request_stop(self) -> None:
@@ -88,6 +92,8 @@ class ChatWorker(QThread):
                 self.messages,
                 temperature=self.temperature,
                 top_p=self.top_p,
+                top_k=self.top_k,
+                repeat_penalty=self.repeat_penalty,
                 max_tokens=self.max_tokens,
                 stop_flag=lambda: self._stop,
                 on_token=on_token,

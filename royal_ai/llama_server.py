@@ -131,7 +131,10 @@ class LlamaServer:
             "--n-gpu-layers", str(n_gpu_layers if n_gpu_layers != 0 else 0),
             "--parallel", "1",
             "--no-webui",
-            "--cors",
+            # CORS: bu surumde --cors bayragi yok; baslik/origin parametreleri kullanilir.
+            "--cors-origins", "*",
+            "--cors-methods", "GET, POST, OPTIONS",
+            "--cors-headers", "*",
         ]
 
         creationflags = 0
@@ -206,9 +209,11 @@ class LlamaServer:
     def stream_chat(
         self,
         messages: list[dict],
-        temperature: float = 0.7,
-        top_p: float = 0.9,
-        max_tokens: int = 1024,
+        temperature: float = 0.6,
+        top_p: float = 0.95,
+        top_k: int = 20,
+        repeat_penalty: float = 1.05,
+        max_tokens: int = 1536,
         stop_flag: Callable[[], bool] | None = None,
         on_token: Callable[[str], None] | None = None,
     ) -> str:
@@ -222,6 +227,8 @@ class LlamaServer:
                 "messages": messages,
                 "temperature": temperature,
                 "top_p": top_p,
+                "top_k": top_k,
+                "repeat_penalty": repeat_penalty,
                 "max_tokens": max_tokens,
                 "stream": True,
                 "cache_prompt": True,
