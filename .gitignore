@@ -7,6 +7,7 @@ models/*.part
 # ---- site indirme dosyasi: GitHub Releases'te tutulur ----
 site/downloads/*.exe
 site/downloads/*.zip
+!site/downloads/README.txt
 
 # ---- gelistirme ortami ----
 .venv/

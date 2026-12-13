@@ -154,3 +154,21 @@ Royal AI/
 ## Lisans
 
 Model ağırlıkları Apache-2.0 (Qwen3), llama.cpp MIT lisanslıdır.
+
+---
+
+## Web sitesi ve tarayıcıdan sohbet
+
+`site/` klasörü Vercel'e hazır statik bir sitedir:
+
+- **Ana sayfa:** three.js sahnesi, özellikler, 3 adımlı kurulum, SSS, indirme.
+- **`/chat`:** tarayıcıdan gerçek sohbet. Uygulama açıkken `127.0.0.1` üzerinde
+  küçük bir köprü sunucu (`royal_ai/web_server.py`) çalışır; site oraya bağlanır.
+  Model ve mesajlar kullanıcının bilgisayarından çıkmaz.
+
+Yayınlama adımları: [`site/README.md`](site/README.md)
+
+```bat
+cd site
+npx vercel --prod
+```
