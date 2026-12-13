@@ -1,9 +1,8 @@
 {
   "version": "1.0.0",
-  "size": "684 MB",
+  "size": "1369 MB",
   "file": "https://github.com/efegamereissss-cell/RoyalAi/releases/latest/download/ROYAL-AI-SETUP.exe",
   "platform": "Windows 10/11 (64-bit)",
-  "sha256": "234ea667d836d8739e5127a8baf3c9003c71a87da45aa0864f13477b3e9d4bc4",
-  "released": "2026-12-14",
-  "mirror": "/downloads/ROYAL-AI-SETUP.exe"
+  "sha256": "5331f07bf067a6e5a923b016e734808059329554a058289188e690acc3525342",
+  "released": "2026-12-14"
 }
