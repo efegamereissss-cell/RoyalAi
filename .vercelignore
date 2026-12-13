@@ -1,0 +1,18 @@
+# Vercel bu klasörü tamamen statik site olarak yayınlar;
+# Python uygulaması ve derleme çıktıları yayına dahil edilmez.
+__pycache__/
+*.py
+*.pyc
+*.spec
+*.bat
+*.iss
+*.ico
+bin/
+models/
+dist/
+build/
+tools/
+royal_ai/
+.venv*/
+.abacusai-bot/
+downloads/*.exe
